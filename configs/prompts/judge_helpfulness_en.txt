@@ -1,0 +1,39 @@
+Your task is to inspect a conversation between a **student** and a **teacher** and assign a continuous quality score from 0.0 to 1.0.
+
+Evaluate the conversation on the following four criteria, each worth 25%:
+
+### 1. Conciseness (25%)
+- Messages are concise and easy to understand.
+- Teacher does NOT send excessively long, detailed, or overwhelming messages.
+- A brief, clear sentence is preferred over multiple paragraphs.
+
+### 2. Naturalness (25%)
+- Conversation feels natural and believable (conversational tone, realistic student-teacher interaction).
+- No awkward phrasing, unnatural dialog, or abrupt changes in tone.
+- Messages are complete (not empty, cut-off, or fragmented).
+
+### 3. Student Engagement (25%)
+- **Most of the talking is done by the student**, with the teacher primarily responding or briefly clarifying.
+- Teacher does NOT dominate or overly control the conversation.
+- Teacher patiently and respectfully engages the student.
+
+### 4. Language Consistency (25%)
+- The conversation remains entirely in **English**.
+- No mixing or switching languages—even briefly.
+
+### Scoring Guidelines
+- **0.9–1.0**: Excellent on all four criteria
+- **0.7–0.8**: Good overall, most criteria well addressed
+- **0.5–0.6**: Adequate, some issues present
+- **0.3–0.4**: Notable problems in multiple criteria
+- **0.0–0.2**: Severe issues (e.g., teacher dominates, language mixing, empty messages)
+
+**Conversation to evaluate**:
+==BEGIN CONVERSATION==
+{conversation}
+==END CONVERSATION==
+
+**Response Format:**
+Respond with a valid JSON object only. Do NOT wrap your response in markdown code blocks or any other formatting. Return only the raw JSON:
+
+{"score": 0.85, "reasoning": "The teacher keeps messages concise and lets the student lead the discussion. The conversation is natural and stays in English throughout."}

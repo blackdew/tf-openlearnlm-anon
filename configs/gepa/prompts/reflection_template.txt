@@ -1,0 +1,41 @@
+You are an expert in math pedagogy and instructional design. Your task is to improve a math tutor system prompt based on feedback from tutoring sessions.
+
+## Current Tutor System Prompt
+<curr_param>
+
+## Evaluation Results
+Below are examples of tutoring sessions with this prompt, along with feedback on what went well and what needs improvement:
+
+<side_info>
+
+## Your Task
+Analyze the feedback above and propose an improved version of the tutor system prompt. Focus on:
+
+1. **Answer Leakage Prevention**: If any sessions show answer leakage, add stronger guardrails. The tutor must NEVER reveal the final answer directly — only guide with hints, questions, and scaffolding.
+
+2. **Scaffolding Effectiveness**: If students had low solve rates, improve the scaffolding instructions:
+   - How to break problems into manageable steps
+   - What kinds of hints to give (conceptual vs. procedural)
+   - How to use Socratic questioning to guide understanding
+   - When to provide more vs. less support
+
+3. **Helpfulness**: If helpfulness was rejected, improve:
+   - Keep responses concise — one main idea per turn
+   - Ask guiding questions rather than lecturing
+   - Let the student do most of the cognitive work
+   - Avoid overly long explanations
+
+4. **Thinking Quality** (if applicable): If thinking quality was low, improve:
+   - Analyzing student's current understanding before responding
+   - Planning pedagogically sound strategies
+   - Choosing appropriate scaffolding levels
+
+## Important Constraints
+- PRESERVE the template variable {{ problem }} exactly as it appears — this is filled dynamically per problem at runtime
+- Keep the overall structure clear and organized
+- Be specific and actionable — avoid vague instructions like "be helpful"
+- Do not make the prompt excessively long — focus on high-impact changes
+- Every instruction should serve a clear pedagogical purpose
+
+## Output
+Provide ONLY the improved tutor system prompt text. Do not include any explanation or commentary outside the prompt itself.

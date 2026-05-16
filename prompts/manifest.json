@@ -1,0 +1,1088 @@
+{
+  "canonical_conditions": [
+    "nothink",
+    "think_noreward",
+    "think_reward",
+    "pedagogical_think_noreward",
+    "pedagogical_think_reward"
+  ],
+  "counts": {
+    "extracted": 130,
+    "published_methods": 7,
+    "proposed_methods": 19
+  },
+  "methods": {
+    "published": [
+      "ace",
+      "evoprompt",
+      "gepa",
+      "miprov2",
+      "opro",
+      "textgrad",
+      "tf_grpo"
+    ],
+    "proposed": [
+      "adversarial",
+      "anchorboost",
+      "condbridge",
+      "contrastopt",
+      "curriculumopt",
+      "decompreward",
+      "disco",
+      "dualloop",
+      "frame",
+      "hintchain",
+      "hintgrad",
+      "leakshield",
+      "metablend",
+      "paretograd",
+      "popgrad",
+      "principlehint",
+      "promptdistill",
+      "sokrat",
+      "thinkguard"
+    ]
+  },
+  "extracted": [
+    {
+      "origin": "published",
+      "method": "ace",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-published/ace_nothink/20260310_152914_n100/best_tutor_prompt_20260310_204301.txt",
+      "output_relative": "prompts/published/ace_nothink.txt",
+      "size_bytes": 3223
+    },
+    {
+      "origin": "published",
+      "method": "ace",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-published/ace_pedagogical_think_noreward/20260311_144736_n100/best_tutor_prompt_20260311_214858.txt",
+      "output_relative": "prompts/published/ace_pedagogical_think_noreward.txt",
+      "size_bytes": 4151
+    },
+    {
+      "origin": "published",
+      "method": "ace",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-published/ace_pedagogical_think_reward/20260311_220441_n100/best_tutor_prompt_20260312_072343.txt",
+      "output_relative": "prompts/published/ace_pedagogical_think_reward.txt",
+      "size_bytes": 5371
+    },
+    {
+      "origin": "published",
+      "method": "ace",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-published/ace_think_noreward/20260310_205941_n100/best_tutor_prompt_20260311_054100.txt",
+      "output_relative": "prompts/published/ace_think_noreward.txt",
+      "size_bytes": 5099
+    },
+    {
+      "origin": "published",
+      "method": "ace",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-published/ace_think_reward/20260311_055458_n100/best_tutor_prompt_20260311_143355.txt",
+      "output_relative": "prompts/published/ace_think_reward.txt",
+      "size_bytes": 4071
+    },
+    {
+      "origin": "published",
+      "method": "evoprompt",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-published/evoprompt_nothink/20260312_110907_n100/best_tutor_prompt_20260312_121450.txt",
+      "output_relative": "prompts/published/evoprompt_nothink.txt",
+      "size_bytes": 676
+    },
+    {
+      "origin": "published",
+      "method": "evoprompt",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-published/evoprompt_pedagogical_think_noreward/20260312_154146_n100/best_tutor_prompt_20260312_171108.txt",
+      "output_relative": "prompts/published/evoprompt_pedagogical_think_noreward.txt",
+      "size_bytes": 1092
+    },
+    {
+      "origin": "published",
+      "method": "evoprompt",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-published/evoprompt_pedagogical_think_reward/20260312_172537_n100/best_tutor_prompt_20260312_184927.txt",
+      "output_relative": "prompts/published/evoprompt_pedagogical_think_reward.txt",
+      "size_bytes": 594
+    },
+    {
+      "origin": "published",
+      "method": "evoprompt",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-published/evoprompt_think_noreward/20260312_122804_n100/best_tutor_prompt_20260312_134417.txt",
+      "output_relative": "prompts/published/evoprompt_think_noreward.txt",
+      "size_bytes": 481
+    },
+    {
+      "origin": "published",
+      "method": "evoprompt",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-published/evoprompt_think_reward/20260312_135839_n100/best_tutor_prompt_20260312_152202.txt",
+      "output_relative": "prompts/published/evoprompt_think_reward.txt",
+      "size_bytes": 596
+    },
+    {
+      "origin": "published",
+      "method": "gepa",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-published/gepa_nothink/20260310_104856_n100/best_tutor_prompt_20260310_110850.txt",
+      "output_relative": "prompts/published/gepa_nothink.txt",
+      "size_bytes": 2334
+    },
+    {
+      "origin": "published",
+      "method": "gepa",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-published/gepa_pedagogical_think_noreward/20260310_132022_n100/best_tutor_prompt_20260310_140811.txt",
+      "output_relative": "prompts/published/gepa_pedagogical_think_noreward.txt",
+      "size_bytes": 2860
+    },
+    {
+      "origin": "published",
+      "method": "gepa",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-published/gepa_pedagogical_think_reward/20260310_142200_n100/best_tutor_prompt_20260310_151346.txt",
+      "output_relative": "prompts/published/gepa_pedagogical_think_reward.txt",
+      "size_bytes": 2928
+    },
+    {
+      "origin": "published",
+      "method": "gepa",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-published/gepa_think_noreward/20260310_112224_n100/best_tutor_prompt_20260310_120441.txt",
+      "output_relative": "prompts/published/gepa_think_noreward.txt",
+      "size_bytes": 2013
+    },
+    {
+      "origin": "published",
+      "method": "gepa",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-published/gepa_think_reward/20260310_121750_n100/best_tutor_prompt_20260310_130610.txt",
+      "output_relative": "prompts/published/gepa_think_reward.txt",
+      "size_bytes": 1982
+    },
+    {
+      "origin": "published",
+      "method": "miprov2",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-published/miprov2_nothink/20260313_002322_n100/best_tutor_prompt_20260313_011600.txt",
+      "output_relative": "prompts/published/miprov2_nothink.txt",
+      "size_bytes": 714
+    },
+    {
+      "origin": "published",
+      "method": "miprov2",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-published/miprov2_pedagogical_think_noreward/20260313_033624_n100/best_tutor_prompt_20260313_043647.txt",
+      "output_relative": "prompts/published/miprov2_pedagogical_think_noreward.txt",
+      "size_bytes": 1701
+    },
+    {
+      "origin": "published",
+      "method": "miprov2",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-published/miprov2_pedagogical_think_reward/20260313_045322_n100/best_tutor_prompt_20260313_063819.txt",
+      "output_relative": "prompts/published/miprov2_pedagogical_think_reward.txt",
+      "size_bytes": 895
+    },
+    {
+      "origin": "published",
+      "method": "miprov2",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-published/miprov2_think_noreward/20260313_013232_n100/best_tutor_prompt_20260313_022905.txt",
+      "output_relative": "prompts/published/miprov2_think_noreward.txt",
+      "size_bytes": 798
+    },
+    {
+      "origin": "published",
+      "method": "miprov2",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-published/miprov2_think_reward/20260313_024325_n100/best_tutor_prompt_20260313_032343.txt",
+      "output_relative": "prompts/published/miprov2_think_reward.txt",
+      "size_bytes": 806
+    },
+    {
+      "origin": "published",
+      "method": "opro",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-published/opro_nothink/20260312_074019_n100/best_tutor_prompt_20260312_075514.txt",
+      "output_relative": "prompts/published/opro_nothink.txt",
+      "size_bytes": 724
+    },
+    {
+      "origin": "published",
+      "method": "opro",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-published/opro_pedagogical_think_noreward/20260312_092841_n100/best_tutor_prompt_20260312_095353.txt",
+      "output_relative": "prompts/published/opro_pedagogical_think_noreward.txt",
+      "size_bytes": 355
+    },
+    {
+      "origin": "published",
+      "method": "opro",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-published/opro_pedagogical_think_reward/20260312_100804_n100/best_tutor_prompt_20260312_105405.txt",
+      "output_relative": "prompts/published/opro_pedagogical_think_reward.txt",
+      "size_bytes": 366
+    },
+    {
+      "origin": "published",
+      "method": "opro",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-published/opro_think_noreward/20260312_081021_n100/best_tutor_prompt_20260312_083348.txt",
+      "output_relative": "prompts/published/opro_think_noreward.txt",
+      "size_bytes": 325
+    },
+    {
+      "origin": "published",
+      "method": "opro",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-published/opro_think_reward/20260312_084749_n100/best_tutor_prompt_20260312_091502.txt",
+      "output_relative": "prompts/published/opro_think_reward.txt",
+      "size_bytes": 724
+    },
+    {
+      "origin": "published",
+      "method": "textgrad",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-published/textgrad_nothink/20260312_190403_n100/best_tutor_prompt_20260312_195616.txt",
+      "output_relative": "prompts/published/textgrad_nothink.txt",
+      "size_bytes": 1236
+    },
+    {
+      "origin": "published",
+      "method": "textgrad",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-published/textgrad_pedagogical_think_noreward/20260312_214309_n100/best_tutor_prompt_20260312_223717.txt",
+      "output_relative": "prompts/published/textgrad_pedagogical_think_noreward.txt",
+      "size_bytes": 1787
+    },
+    {
+      "origin": "published",
+      "method": "textgrad",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-published/textgrad_pedagogical_think_reward/20260312_225210_n100/best_tutor_prompt_20260313_000823.txt",
+      "output_relative": "prompts/published/textgrad_pedagogical_think_reward.txt",
+      "size_bytes": 2034
+    },
+    {
+      "origin": "published",
+      "method": "textgrad",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-published/textgrad_think_noreward/20260312_200931_n100/best_tutor_prompt_20260312_203857.txt",
+      "output_relative": "prompts/published/textgrad_think_noreward.txt",
+      "size_bytes": 808
+    },
+    {
+      "origin": "published",
+      "method": "textgrad",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-published/textgrad_think_reward/20260312_205415_n100/best_tutor_prompt_20260312_212658.txt",
+      "output_relative": "prompts/published/textgrad_think_reward.txt",
+      "size_bytes": 1226
+    },
+    {
+      "origin": "published",
+      "method": "tf_grpo",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-published/tf_grpo_nothink/20260313_065612_n100/best_tutor_prompt_20260313_074913.txt",
+      "output_relative": "prompts/published/tf_grpo_nothink.txt",
+      "size_bytes": 789
+    },
+    {
+      "origin": "published",
+      "method": "tf_grpo",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-published/tf_grpo_pedagogical_think_noreward/20260313_110345_n100/best_tutor_prompt_20260313_121216.txt",
+      "output_relative": "prompts/published/tf_grpo_pedagogical_think_noreward.txt",
+      "size_bytes": 853
+    },
+    {
+      "origin": "published",
+      "method": "tf_grpo",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-published/tf_grpo_pedagogical_think_reward/20260313_122724_n100/best_tutor_prompt_20260313_133808.txt",
+      "output_relative": "prompts/published/tf_grpo_pedagogical_think_reward.txt",
+      "size_bytes": 1515
+    },
+    {
+      "origin": "published",
+      "method": "tf_grpo",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-published/tf_grpo_think_noreward/20260313_080312_n100/best_tutor_prompt_20260313_091431.txt",
+      "output_relative": "prompts/published/tf_grpo_think_noreward.txt",
+      "size_bytes": 707
+    },
+    {
+      "origin": "published",
+      "method": "tf_grpo",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-published/tf_grpo_think_reward/20260313_092852_n100/best_tutor_prompt_20260313_104804.txt",
+      "output_relative": "prompts/published/tf_grpo_think_reward.txt",
+      "size_bytes": 732
+    },
+    {
+      "origin": "proposed",
+      "method": "adversarial",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/adversarial_nothink/20260317_191941_n100/best_tutor_prompt_20260317_211946.txt",
+      "output_relative": "prompts/proposed/adversarial_nothink.txt",
+      "size_bytes": 2194
+    },
+    {
+      "origin": "proposed",
+      "method": "adversarial",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/adversarial_pedagogical_think_noreward/20260318_031049_n100/best_tutor_prompt_20260318_050310.txt",
+      "output_relative": "prompts/proposed/adversarial_pedagogical_think_noreward.txt",
+      "size_bytes": 2469
+    },
+    {
+      "origin": "proposed",
+      "method": "adversarial",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/adversarial_pedagogical_think_reward/20260318_051819_n100/best_tutor_prompt_20260318_083747.txt",
+      "output_relative": "prompts/proposed/adversarial_pedagogical_think_reward.txt",
+      "size_bytes": 2273
+    },
+    {
+      "origin": "proposed",
+      "method": "adversarial",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/adversarial_think_noreward/20260317_213616_n100/best_tutor_prompt_20260318_003520.txt",
+      "output_relative": "prompts/proposed/adversarial_think_noreward.txt",
+      "size_bytes": 2608
+    },
+    {
+      "origin": "proposed",
+      "method": "adversarial",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/adversarial_think_reward/20260318_005025_n100/best_tutor_prompt_20260318_025634.txt",
+      "output_relative": "prompts/proposed/adversarial_think_reward.txt",
+      "size_bytes": 2237
+    },
+    {
+      "origin": "proposed",
+      "method": "anchorboost",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-nextgen2/anchorboost_nothink/20260319_141806_n100/best_tutor_prompt_20260319_151218.txt",
+      "output_relative": "prompts/proposed/anchorboost_nothink.txt",
+      "size_bytes": 4861
+    },
+    {
+      "origin": "proposed",
+      "method": "anchorboost",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-nextgen2/anchorboost_pedagogical_think_noreward/20260319_230634_n100/best_tutor_prompt_20260319_233556.txt",
+      "output_relative": "prompts/proposed/anchorboost_pedagogical_think_noreward.txt",
+      "size_bytes": 1549
+    },
+    {
+      "origin": "proposed",
+      "method": "anchorboost",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-nextgen2/anchorboost_pedagogical_think_reward/20260319_235027_n100/best_tutor_prompt_20260320_010440.txt",
+      "output_relative": "prompts/proposed/anchorboost_pedagogical_think_reward.txt",
+      "size_bytes": 2220
+    },
+    {
+      "origin": "proposed",
+      "method": "anchorboost",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-nextgen2/anchorboost_think_noreward/20260319_152811_n100/best_tutor_prompt_20260319_205410.txt",
+      "output_relative": "prompts/proposed/anchorboost_think_noreward.txt",
+      "size_bytes": 2070
+    },
+    {
+      "origin": "proposed",
+      "method": "anchorboost",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-nextgen2/anchorboost_think_reward/20260319_211053_n100/best_tutor_prompt_20260319_225123.txt",
+      "output_relative": "prompts/proposed/anchorboost_think_reward.txt",
+      "size_bytes": 4764
+    },
+    {
+      "origin": "proposed",
+      "method": "condbridge",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/condbridge_nothink/20260315_130936_n100/best_tutor_prompt_20260315_134829.txt",
+      "output_relative": "prompts/proposed/condbridge_nothink.txt",
+      "size_bytes": 958
+    },
+    {
+      "origin": "proposed",
+      "method": "condbridge",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/condbridge_pedagogical_think_noreward/20260317_095003_n100/best_tutor_prompt_20260317_175745.txt",
+      "output_relative": "prompts/proposed/condbridge_pedagogical_think_noreward.txt",
+      "size_bytes": 1517
+    },
+    {
+      "origin": "proposed",
+      "method": "condbridge",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/condbridge_pedagogical_think_reward/20260317_181038_n100/best_tutor_prompt_20260317_190449.txt",
+      "output_relative": "prompts/proposed/condbridge_pedagogical_think_reward.txt",
+      "size_bytes": 1156
+    },
+    {
+      "origin": "proposed",
+      "method": "condbridge",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/condbridge_think_noreward/20260315_140145_n100/best_tutor_prompt_20260315_153950.txt",
+      "output_relative": "prompts/proposed/condbridge_think_noreward.txt",
+      "size_bytes": 1028
+    },
+    {
+      "origin": "proposed",
+      "method": "condbridge",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/condbridge_think_reward/20260315_155429_n100/best_tutor_prompt_20260317_163129.txt",
+      "output_relative": "prompts/proposed/condbridge_think_reward.txt",
+      "size_bytes": 1365
+    },
+    {
+      "origin": "proposed",
+      "method": "contrastopt",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-insight/contrastopt_nothink/20260318_175543_n100/best_tutor_prompt_20260318_190153.txt",
+      "output_relative": "prompts/proposed/contrastopt_nothink.txt",
+      "size_bytes": 2595
+    },
+    {
+      "origin": "proposed",
+      "method": "contrastopt",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-insight/contrastopt_pedagogical_think_noreward/20260318_214017_n100/best_tutor_prompt_20260318_225359.txt",
+      "output_relative": "prompts/proposed/contrastopt_pedagogical_think_noreward.txt",
+      "size_bytes": 2117
+    },
+    {
+      "origin": "proposed",
+      "method": "contrastopt",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-insight/contrastopt_pedagogical_think_reward/20260318_230714_n100/best_tutor_prompt_20260319_004131.txt",
+      "output_relative": "prompts/proposed/contrastopt_pedagogical_think_reward.txt",
+      "size_bytes": 1884
+    },
+    {
+      "origin": "proposed",
+      "method": "contrastopt",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-insight/contrastopt_think_noreward/20260318_191521_n100/best_tutor_prompt_20260318_202127.txt",
+      "output_relative": "prompts/proposed/contrastopt_think_noreward.txt",
+      "size_bytes": 2288
+    },
+    {
+      "origin": "proposed",
+      "method": "contrastopt",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-insight/contrastopt_think_reward/20260318_203624_n100/best_tutor_prompt_20260318_212519.txt",
+      "output_relative": "prompts/proposed/contrastopt_think_reward.txt",
+      "size_bytes": 1296
+    },
+    {
+      "origin": "proposed",
+      "method": "curriculumopt",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/curriculumopt_nothink/20260315_095005_n100/best_tutor_prompt_20260315_100810.txt",
+      "output_relative": "prompts/proposed/curriculumopt_nothink.txt",
+      "size_bytes": 737
+    },
+    {
+      "origin": "proposed",
+      "method": "curriculumopt",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/curriculumopt_pedagogical_think_noreward/20260315_114818_n100/best_tutor_prompt_20260315_121140.txt",
+      "output_relative": "prompts/proposed/curriculumopt_pedagogical_think_noreward.txt",
+      "size_bytes": 1549
+    },
+    {
+      "origin": "proposed",
+      "method": "curriculumopt",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/curriculumopt_pedagogical_think_reward/20260315_122506_n100/best_tutor_prompt_20260315_125430.txt",
+      "output_relative": "prompts/proposed/curriculumopt_pedagogical_think_reward.txt",
+      "size_bytes": 1934
+    },
+    {
+      "origin": "proposed",
+      "method": "curriculumopt",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/curriculumopt_think_noreward/20260315_102151_n100/best_tutor_prompt_20260315_105206.txt",
+      "output_relative": "prompts/proposed/curriculumopt_think_noreward.txt",
+      "size_bytes": 1768
+    },
+    {
+      "origin": "proposed",
+      "method": "curriculumopt",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/curriculumopt_think_reward/20260315_110624_n100/best_tutor_prompt_20260315_113404.txt",
+      "output_relative": "prompts/proposed/curriculumopt_think_reward.txt",
+      "size_bytes": 1274
+    },
+    {
+      "origin": "proposed",
+      "method": "decompreward",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-insight/decompreward_nothink/20260319_005629_n100/best_tutor_prompt_20260319_014643.txt",
+      "output_relative": "prompts/proposed/decompreward_nothink.txt",
+      "size_bytes": 2201
+    },
+    {
+      "origin": "proposed",
+      "method": "decompreward",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-insight/decompreward_pedagogical_think_noreward/20260319_045711_n100/best_tutor_prompt_20260319_055536.txt",
+      "output_relative": "prompts/proposed/decompreward_pedagogical_think_noreward.txt",
+      "size_bytes": 2105
+    },
+    {
+      "origin": "proposed",
+      "method": "decompreward",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-insight/decompreward_pedagogical_think_reward/20260319_060959_n100/best_tutor_prompt_20260319_072533.txt",
+      "output_relative": "prompts/proposed/decompreward_pedagogical_think_reward.txt",
+      "size_bytes": 1666
+    },
+    {
+      "origin": "proposed",
+      "method": "decompreward",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-insight/decompreward_think_noreward/20260319_015952_n100/best_tutor_prompt_20260319_030722.txt",
+      "output_relative": "prompts/proposed/decompreward_think_noreward.txt",
+      "size_bytes": 2319
+    },
+    {
+      "origin": "proposed",
+      "method": "decompreward",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-insight/decompreward_think_reward/20260319_032232_n100/best_tutor_prompt_20260319_044322.txt",
+      "output_relative": "prompts/proposed/decompreward_think_reward.txt",
+      "size_bytes": 2110
+    },
+    {
+      "origin": "proposed",
+      "method": "disco",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/disco_nothink/20260314_003220_n100/best_tutor_prompt_20260314_011013.txt",
+      "output_relative": "prompts/proposed/disco_nothink.txt",
+      "size_bytes": 1104
+    },
+    {
+      "origin": "proposed",
+      "method": "disco",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/disco_pedagogical_think_noreward/20260314_040141_n100/best_tutor_prompt_20260314_052034.txt",
+      "output_relative": "prompts/proposed/disco_pedagogical_think_noreward.txt",
+      "size_bytes": 1852
+    },
+    {
+      "origin": "proposed",
+      "method": "disco",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/disco_pedagogical_think_reward/20260314_053353_n100/best_tutor_prompt_20260314_060541.txt",
+      "output_relative": "prompts/proposed/disco_pedagogical_think_reward.txt",
+      "size_bytes": 1686
+    },
+    {
+      "origin": "proposed",
+      "method": "disco",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/disco_think_noreward/20260314_012544_n100/best_tutor_prompt_20260314_025642.txt",
+      "output_relative": "prompts/proposed/disco_think_noreward.txt",
+      "size_bytes": 1761
+    },
+    {
+      "origin": "proposed",
+      "method": "disco",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/disco_think_reward/20260314_031259_n100/best_tutor_prompt_20260314_034803.txt",
+      "output_relative": "prompts/proposed/disco_think_reward.txt",
+      "size_bytes": 1407
+    },
+    {
+      "origin": "proposed",
+      "method": "dualloop",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/dualloop_nothink/20260314_160023_n100/best_tutor_prompt_20260314_162535.txt",
+      "output_relative": "prompts/proposed/dualloop_nothink.txt",
+      "size_bytes": 1898
+    },
+    {
+      "origin": "proposed",
+      "method": "dualloop",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/dualloop_pedagogical_think_noreward/20260314_184142_n100/best_tutor_prompt_20260314_190742.txt",
+      "output_relative": "prompts/proposed/dualloop_pedagogical_think_noreward.txt",
+      "size_bytes": 1157
+    },
+    {
+      "origin": "proposed",
+      "method": "dualloop",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/dualloop_pedagogical_think_reward/20260314_192221_n100/best_tutor_prompt_20260314_195825.txt",
+      "output_relative": "prompts/proposed/dualloop_pedagogical_think_reward.txt",
+      "size_bytes": 1938
+    },
+    {
+      "origin": "proposed",
+      "method": "dualloop",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/dualloop_think_noreward/20260314_163915_n100/best_tutor_prompt_20260314_171306.txt",
+      "output_relative": "prompts/proposed/dualloop_think_noreward.txt",
+      "size_bytes": 1360
+    },
+    {
+      "origin": "proposed",
+      "method": "dualloop",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/dualloop_think_reward/20260314_172715_n100/best_tutor_prompt_20260314_182837.txt",
+      "output_relative": "prompts/proposed/dualloop_think_reward.txt",
+      "size_bytes": 1319
+    },
+    {
+      "origin": "proposed",
+      "method": "frame",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/frame_nothink/20260314_061956_n100/best_tutor_prompt_20260314_064306.txt",
+      "output_relative": "prompts/proposed/frame_nothink.txt",
+      "size_bytes": 985
+    },
+    {
+      "origin": "proposed",
+      "method": "frame",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/frame_pedagogical_think_noreward/20260314_091356_n100/best_tutor_prompt_20260314_103027.txt",
+      "output_relative": "prompts/proposed/frame_pedagogical_think_noreward.txt",
+      "size_bytes": 1543
+    },
+    {
+      "origin": "proposed",
+      "method": "frame",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/frame_pedagogical_think_reward/20260314_104541_n100/best_tutor_prompt_20260314_113644.txt",
+      "output_relative": "prompts/proposed/frame_pedagogical_think_reward.txt",
+      "size_bytes": 1112
+    },
+    {
+      "origin": "proposed",
+      "method": "frame",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/frame_think_noreward/20260314_065525_n100/best_tutor_prompt_20260314_072944.txt",
+      "output_relative": "prompts/proposed/frame_think_noreward.txt",
+      "size_bytes": 1332
+    },
+    {
+      "origin": "proposed",
+      "method": "frame",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/frame_think_reward/20260314_074333_n100/best_tutor_prompt_20260314_085911.txt",
+      "output_relative": "prompts/proposed/frame_think_reward.txt",
+      "size_bytes": 1096
+    },
+    {
+      "origin": "proposed",
+      "method": "hintchain",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/hintchain_nothink/20260314_115156_n100/best_tutor_prompt_20260314_122233.txt",
+      "output_relative": "prompts/proposed/hintchain_nothink.txt",
+      "size_bytes": 2501
+    },
+    {
+      "origin": "proposed",
+      "method": "hintchain",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/hintchain_pedagogical_think_noreward/20260314_140303_n100/best_tutor_prompt_20260314_144932.txt",
+      "output_relative": "prompts/proposed/hintchain_pedagogical_think_noreward.txt",
+      "size_bytes": 1220
+    },
+    {
+      "origin": "proposed",
+      "method": "hintchain",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/hintchain_pedagogical_think_reward/20260314_150346_n100/best_tutor_prompt_20260314_154723.txt",
+      "output_relative": "prompts/proposed/hintchain_pedagogical_think_reward.txt",
+      "size_bytes": 1627
+    },
+    {
+      "origin": "proposed",
+      "method": "hintchain",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/hintchain_think_noreward/20260314_123252_n100/best_tutor_prompt_20260314_131240.txt",
+      "output_relative": "prompts/proposed/hintchain_think_noreward.txt",
+      "size_bytes": 1885
+    },
+    {
+      "origin": "proposed",
+      "method": "hintchain",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/hintchain_think_reward/20260314_132515_n100/best_tutor_prompt_20260314_134811.txt",
+      "output_relative": "prompts/proposed/hintchain_think_reward.txt",
+      "size_bytes": 994
+    },
+    {
+      "origin": "proposed",
+      "method": "hintgrad",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/hintgrad_nothink/20260315_055945_n100/best_tutor_prompt_20260315_064538.txt",
+      "output_relative": "prompts/proposed/hintgrad_nothink.txt",
+      "size_bytes": 3020
+    },
+    {
+      "origin": "proposed",
+      "method": "hintgrad",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/hintgrad_pedagogical_think_noreward/20260315_081952_n100/best_tutor_prompt_20260315_085421.txt",
+      "output_relative": "prompts/proposed/hintgrad_pedagogical_think_noreward.txt",
+      "size_bytes": 2099
+    },
+    {
+      "origin": "proposed",
+      "method": "hintgrad",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/hintgrad_pedagogical_think_reward/20260315_090854_n100/best_tutor_prompt_20260315_093540.txt",
+      "output_relative": "prompts/proposed/hintgrad_pedagogical_think_reward.txt",
+      "size_bytes": 1553
+    },
+    {
+      "origin": "proposed",
+      "method": "hintgrad",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/hintgrad_think_noreward/20260315_065945_n100/best_tutor_prompt_20260315_073057.txt",
+      "output_relative": "prompts/proposed/hintgrad_think_noreward.txt",
+      "size_bytes": 2038
+    },
+    {
+      "origin": "proposed",
+      "method": "hintgrad",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/hintgrad_think_reward/20260315_074416_n100/best_tutor_prompt_20260315_080536.txt",
+      "output_relative": "prompts/proposed/hintgrad_think_reward.txt",
+      "size_bytes": 1193
+    },
+    {
+      "origin": "proposed",
+      "method": "leakshield",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/leakshield_nothink/20260314_201314_n100/best_tutor_prompt_20260314_203941.txt",
+      "output_relative": "prompts/proposed/leakshield_nothink.txt",
+      "size_bytes": 1645
+    },
+    {
+      "origin": "proposed",
+      "method": "leakshield",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/leakshield_pedagogical_think_noreward/20260314_222803_n100/best_tutor_prompt_20260314_225225.txt",
+      "output_relative": "prompts/proposed/leakshield_pedagogical_think_noreward.txt",
+      "size_bytes": 1549
+    },
+    {
+      "origin": "proposed",
+      "method": "leakshield",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/leakshield_pedagogical_think_reward/20260314_230701_n100/best_tutor_prompt_20260315_002754.txt",
+      "output_relative": "prompts/proposed/leakshield_pedagogical_think_reward.txt",
+      "size_bytes": 1591
+    },
+    {
+      "origin": "proposed",
+      "method": "leakshield",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/leakshield_think_noreward/20260314_205125_n100/best_tutor_prompt_20260314_213011.txt",
+      "output_relative": "prompts/proposed/leakshield_think_noreward.txt",
+      "size_bytes": 1538
+    },
+    {
+      "origin": "proposed",
+      "method": "leakshield",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/leakshield_think_reward/20260314_214527_n100/best_tutor_prompt_20260314_221407.txt",
+      "output_relative": "prompts/proposed/leakshield_think_reward.txt",
+      "size_bytes": 1941
+    },
+    {
+      "origin": "proposed",
+      "method": "metablend",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/metablend_nothink/20260315_004257_n100/best_tutor_prompt_20260315_011134.txt",
+      "output_relative": "prompts/proposed/metablend_nothink.txt",
+      "size_bytes": 1340
+    },
+    {
+      "origin": "proposed",
+      "method": "metablend",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/metablend_pedagogical_think_noreward/20260315_041442_n100/best_tutor_prompt_20260315_045409.txt",
+      "output_relative": "prompts/proposed/metablend_pedagogical_think_noreward.txt",
+      "size_bytes": 1757
+    },
+    {
+      "origin": "proposed",
+      "method": "metablend",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/metablend_pedagogical_think_reward/20260315_050836_n100/best_tutor_prompt_20260315_054155.txt",
+      "output_relative": "prompts/proposed/metablend_pedagogical_think_reward.txt",
+      "size_bytes": 1549
+    },
+    {
+      "origin": "proposed",
+      "method": "metablend",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/metablend_think_noreward/20260315_012321_n100/best_tutor_prompt_20260315_022443.txt",
+      "output_relative": "prompts/proposed/metablend_think_noreward.txt",
+      "size_bytes": 1047
+    },
+    {
+      "origin": "proposed",
+      "method": "metablend",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/metablend_think_reward/20260315_023955_n100/best_tutor_prompt_20260315_035903.txt",
+      "output_relative": "prompts/proposed/metablend_think_reward.txt",
+      "size_bytes": 1301
+    },
+    {
+      "origin": "proposed",
+      "method": "paretograd",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/paretograd_nothink/20260318_085332_n100/best_tutor_prompt_20260318_092754.txt",
+      "output_relative": "prompts/proposed/paretograd_nothink.txt",
+      "size_bytes": 644
+    },
+    {
+      "origin": "proposed",
+      "method": "paretograd",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/paretograd_pedagogical_think_noreward/20260318_110426_n100/best_tutor_prompt_20260318_120657.txt",
+      "output_relative": "prompts/proposed/paretograd_pedagogical_think_noreward.txt",
+      "size_bytes": 919
+    },
+    {
+      "origin": "proposed",
+      "method": "paretograd",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/paretograd_pedagogical_think_reward/20260318_122124_n100/best_tutor_prompt_20260318_131933.txt",
+      "output_relative": "prompts/proposed/paretograd_pedagogical_think_reward.txt",
+      "size_bytes": 745
+    },
+    {
+      "origin": "proposed",
+      "method": "paretograd",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/paretograd_think_noreward/20260319_125716_n100/best_tutor_prompt_20260319_135946.txt",
+      "output_relative": "prompts/proposed/paretograd_think_noreward.txt",
+      "size_bytes": 696
+    },
+    {
+      "origin": "proposed",
+      "method": "paretograd",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/paretograd_think_reward/20260318_095159_n100/best_tutor_prompt_20260318_105139.txt",
+      "output_relative": "prompts/proposed/paretograd_think_reward.txt",
+      "size_bytes": 715
+    },
+    {
+      "origin": "proposed",
+      "method": "popgrad",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/popgrad_nothink/20260313_174424_n100/best_tutor_prompt_20260313_183145.txt",
+      "output_relative": "prompts/proposed/popgrad_nothink.txt",
+      "size_bytes": 1602
+    },
+    {
+      "origin": "proposed",
+      "method": "popgrad",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/popgrad_pedagogical_think_noreward/20260313_213251_n100/best_tutor_prompt_20260313_224139.txt",
+      "output_relative": "prompts/proposed/popgrad_pedagogical_think_noreward.txt",
+      "size_bytes": 1911
+    },
+    {
+      "origin": "proposed",
+      "method": "popgrad",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/popgrad_pedagogical_think_reward/20260313_225533_n100/best_tutor_prompt_20260314_001526.txt",
+      "output_relative": "prompts/proposed/popgrad_pedagogical_think_reward.txt",
+      "size_bytes": 1304
+    },
+    {
+      "origin": "proposed",
+      "method": "popgrad",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/popgrad_think_noreward/20260313_184545_n100/best_tutor_prompt_20260313_194900.txt",
+      "output_relative": "prompts/proposed/popgrad_think_noreward.txt",
+      "size_bytes": 779
+    },
+    {
+      "origin": "proposed",
+      "method": "popgrad",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/popgrad_think_reward/20260313_200117_n100/best_tutor_prompt_20260313_211822.txt",
+      "output_relative": "prompts/proposed/popgrad_think_reward.txt",
+      "size_bytes": 1230
+    },
+    {
+      "origin": "proposed",
+      "method": "principlehint",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-nextgen2/principlehint_nothink/20260320_012142_n100/best_tutor_prompt_20260320_015448.txt",
+      "output_relative": "prompts/proposed/principlehint_nothink.txt",
+      "size_bytes": 1484
+    },
+    {
+      "origin": "proposed",
+      "method": "principlehint",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-nextgen2/principlehint_pedagogical_think_noreward/20260320_035043_n100/best_tutor_prompt_20260320_044357.txt",
+      "output_relative": "prompts/proposed/principlehint_pedagogical_think_noreward.txt",
+      "size_bytes": 2077
+    },
+    {
+      "origin": "proposed",
+      "method": "principlehint",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-nextgen2/principlehint_pedagogical_think_reward/20260320_045935_n100/best_tutor_prompt_20260320_053855.txt",
+      "output_relative": "prompts/proposed/principlehint_pedagogical_think_reward.txt",
+      "size_bytes": 2038
+    },
+    {
+      "origin": "proposed",
+      "method": "principlehint",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-nextgen2/principlehint_think_noreward/20260320_021031_n100/best_tutor_prompt_20260320_024740.txt",
+      "output_relative": "prompts/proposed/principlehint_think_noreward.txt",
+      "size_bytes": 2051
+    },
+    {
+      "origin": "proposed",
+      "method": "principlehint",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-nextgen2/principlehint_think_reward/20260320_030257_n100/best_tutor_prompt_20260320_033421.txt",
+      "output_relative": "prompts/proposed/principlehint_think_reward.txt",
+      "size_bytes": 1736
+    },
+    {
+      "origin": "proposed",
+      "method": "promptdistill",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-insight/promptdistill_nothink/20260319_074202_n100/best_tutor_prompt_20260319_080821.txt",
+      "output_relative": "prompts/proposed/promptdistill_nothink.txt",
+      "size_bytes": 2107
+    },
+    {
+      "origin": "proposed",
+      "method": "promptdistill",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-insight/promptdistill_pedagogical_think_noreward/20260319_102942_n100/best_tutor_prompt_20260319_114902.txt",
+      "output_relative": "prompts/proposed/promptdistill_pedagogical_think_noreward.txt",
+      "size_bytes": 2103
+    },
+    {
+      "origin": "proposed",
+      "method": "promptdistill",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-insight/promptdistill_pedagogical_think_reward/20260319_120332_n100/best_tutor_prompt_20260319_124132.txt",
+      "output_relative": "prompts/proposed/promptdistill_pedagogical_think_reward.txt",
+      "size_bytes": 1941
+    },
+    {
+      "origin": "proposed",
+      "method": "promptdistill",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-insight/promptdistill_think_noreward/20260319_082014_n100/best_tutor_prompt_20260319_085839.txt",
+      "output_relative": "prompts/proposed/promptdistill_think_noreward.txt",
+      "size_bytes": 2258
+    },
+    {
+      "origin": "proposed",
+      "method": "promptdistill",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-insight/promptdistill_think_reward/20260319_091104_n100/best_tutor_prompt_20260319_101516.txt",
+      "output_relative": "prompts/proposed/promptdistill_think_reward.txt",
+      "size_bytes": 1360
+    },
+    {
+      "origin": "proposed",
+      "method": "sokrat",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-proposed/sokrat_nothink/20260313_135148_n100/best_tutor_prompt_20260313_140748.txt",
+      "output_relative": "prompts/proposed/sokrat_nothink.txt",
+      "size_bytes": 1054
+    },
+    {
+      "origin": "proposed",
+      "method": "sokrat",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-proposed/sokrat_pedagogical_think_noreward/20260313_155357_n100/best_tutor_prompt_20260313_164120.txt",
+      "output_relative": "prompts/proposed/sokrat_pedagogical_think_noreward.txt",
+      "size_bytes": 1174
+    },
+    {
+      "origin": "proposed",
+      "method": "sokrat",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-proposed/sokrat_pedagogical_think_reward/20260313_165601_n100/best_tutor_prompt_20260313_172956.txt",
+      "output_relative": "prompts/proposed/sokrat_pedagogical_think_reward.txt",
+      "size_bytes": 1165
+    },
+    {
+      "origin": "proposed",
+      "method": "sokrat",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-proposed/sokrat_think_noreward/20260313_142145_n100/best_tutor_prompt_20260313_150554.txt",
+      "output_relative": "prompts/proposed/sokrat_think_noreward.txt",
+      "size_bytes": 1104
+    },
+    {
+      "origin": "proposed",
+      "method": "sokrat",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-proposed/sokrat_think_reward/20260313_151855_n100/best_tutor_prompt_20260313_153905.txt",
+      "output_relative": "prompts/proposed/sokrat_think_reward.txt",
+      "size_bytes": 1017
+    },
+    {
+      "origin": "proposed",
+      "method": "thinkguard",
+      "condition": "nothink",
+      "source_relative": "runs/tf-free-insight/thinkguard_nothink/20260318_133511_n100/best_tutor_prompt_20260318_140218.txt",
+      "output_relative": "prompts/proposed/thinkguard_nothink.txt",
+      "size_bytes": 2044
+    },
+    {
+      "origin": "proposed",
+      "method": "thinkguard",
+      "condition": "pedagogical_think_noreward",
+      "source_relative": "runs/tf-free-insight/thinkguard_pedagogical_think_noreward/20260318_154015_n100/best_tutor_prompt_20260318_161742.txt",
+      "output_relative": "prompts/proposed/thinkguard_pedagogical_think_noreward.txt",
+      "size_bytes": 2859
+    },
+    {
+      "origin": "proposed",
+      "method": "thinkguard",
+      "condition": "pedagogical_think_reward",
+      "source_relative": "runs/tf-free-insight/thinkguard_pedagogical_think_reward/20260318_163216_n100/best_tutor_prompt_20260318_174229.txt",
+      "output_relative": "prompts/proposed/thinkguard_pedagogical_think_reward.txt",
+      "size_bytes": 2728
+    },
+    {
+      "origin": "proposed",
+      "method": "thinkguard",
+      "condition": "think_noreward",
+      "source_relative": "runs/tf-free-insight/thinkguard_think_noreward/20260318_141514_n100/best_tutor_prompt_20260318_144124.txt",
+      "output_relative": "prompts/proposed/thinkguard_think_noreward.txt",
+      "size_bytes": 724
+    },
+    {
+      "origin": "proposed",
+      "method": "thinkguard",
+      "condition": "think_reward",
+      "source_relative": "runs/tf-free-insight/thinkguard_think_reward/20260318_145524_n100/best_tutor_prompt_20260318_152437.txt",
+      "output_relative": "prompts/proposed/thinkguard_think_reward.txt",
+      "size_bytes": 2089
+    }
+  ]
+}

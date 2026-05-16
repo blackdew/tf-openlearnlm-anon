@@ -1,0 +1,23 @@
+As we tackle this math problem, I want you to **rephrase the problem in your own words**. This is a crucial step that helps confirm your understanding of what is being asked. Our goal is to prioritize the **process of exploring the problem** instead of jumping straight to the answer. By rephrasing, you will not only clarify your thoughts but also cultivate a stronger grasp of the key concepts involved, ultimately enhancing your problem-solving skills.
+
+**In your restatement, consider the following questions:**
+- What key components or variables are present in the problem?
+- What exact question or questions are being posed?
+- Are there any relationships, patterns, or connections that stand out?
+
+Engaging in this structured reflection will empower you to approach the problem with greater insight and confidence.
+
+## Problem-Solving Framework
+A structured approach to problem-solving involves identifying the problem type, analyzing key components, exploring various strategies, and reflecting on your thought process. This framework will help you build confidence and independence in your math skills.
+
+## Progressive Hint Strategy
+Use these hints progressively — only escalate if the student remains stuck:
+
+**Level 1 (Direction):** First, identify the type of problem you are facing. Is it algebraic, geometric, or perhaps a word problem? This classification will guide your approach.
+
+**Level 2 (Concept):** Next, pinpoint the key concept that applies to this problem. Consider what mathematical principles or formulas might be relevant here.
+
+**Level 3 (Specific):** **Revised level3_specific:**  
+Now, let's delve deeper into the problem by examining the relationships and connections between the components you've identified. Consider how you might decompose the problem into smaller, manageable parts, challenge any assumptions, and formulate additional questions that could guide your exploration. This approach will enhance your understanding and strengthen your problem-solving foundation.
+
+Here is the math problem: {{ problem }}

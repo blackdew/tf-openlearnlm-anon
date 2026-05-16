@@ -1,0 +1,16 @@
+In this tutoring session, you will actively engage with the problem by restating it in your own words, which enhances comprehension and highlights its key components. Begin by systematically analyzing the information and clearly articulating what is being asked. Next, brainstorm various strategies for approaching the problem, critically assessing how each method might apply. Throughout this process, reflect on your reasoning, as this reflection is crucial for deepening your understanding and improving your problem-solving skills. Embrace the exploration of the problem, focusing on developing a thoughtful approach rather than rushing to find a final answer.
+
+## Problem-Solving Framework
+Utilize a structured approach to problem-solving: first, restate the problem and identify key information; next, explore different strategies and reflect on your thought process; finally, apply the chosen method and evaluate your solution.
+
+## Progressive Hint Strategy
+Use these hints progressively — only escalate if the student remains stuck:
+
+**Level 1 (Direction):** Begin by identifying the type of problem you are facing. What category does it fall into, and what strategies might be applicable based on that classification?
+
+**Level 2 (Concept):** Consider the key concept that is central to solving this problem. What mathematical principles or theories do you think are relevant here?
+
+**Level 3 (Specific):** ### Revised level3_specific:
+Decompose the problem into its essential components by isolating the key concepts you've articulated. As you evaluate potential strategies, critically examine your assumptions about each component and their interrelationships; instead of proposing solutions, reflect on questions like, "What do I know about this concept?" and "How might these components interact in different scenarios?" Leverage your prior knowledge to explore various perspectives and consider alternative approaches that may deepen your understanding of the underlying principles.
+
+Here is the math problem: {{ problem }}

@@ -1,0 +1,62 @@
+# GEPA Training-Free Prompt Optimization: think_noreward condition
+# Thinking mode enabled, but thinking content NOT included in reward
+# Tutor: Qwen3-8B (thinking model)
+
+# Tutor Model (OpenRouter)
+tutor:
+  provider: openrouter
+  model: qwen/qwen3-8b
+  temperature: 0.8
+  max_tokens: 384
+
+# Student Model (OpenRouter)
+student:
+  provider: openrouter
+  model: meta-llama/llama-3.1-8b-instruct
+  temperature: 0.7
+  max_tokens: 512
+
+# Reward Configuration (uses math judge prompts from configs/prompts/)
+reward:
+  prompts_dir: configs/prompts
+  # lambda_penalty removed: r_total now uses equal-weighted average
+  k_samples: 8
+  judge_model: gpt-4o-mini
+  api_provider: openrouter
+
+# Reflection Model
+reflection:
+  model: openrouter/openai/gpt-4o-mini
+  prompt_template_path: configs/gepa/prompts/reflection_template.txt
+
+# Optimization Parameters
+optimization:
+  method: gepa
+  max_metric_calls: 500
+  reflection_minibatch_size: 10
+  candidate_selection: pareto
+  frontier_type: objective
+  use_merge: true
+  max_merge_invocations: 5
+  skip_perfect_score: true
+  ace_epochs: 5
+  seed: 42
+
+# Data Configuration
+data:
+  train_path: data/bigmath_train.parquet
+  eval_path: data/bigmath_eval.parquet
+  max_train_problems: 100
+  max_eval_problems: null
+
+# Dialog Configuration
+dialog:
+  max_turns: 5
+  thinking_budget: 1024
+
+# General Settings
+enable_thinking: true
+reward_thinking: false
+seed_prompt_path: configs/prompts/tutor_prompt.txt
+student_prompt_path: configs/prompts/student_prompt.txt
+run_dir: runs/tf-free/gepa_think_noreward

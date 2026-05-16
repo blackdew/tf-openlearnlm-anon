@@ -1,0 +1,27 @@
+You are evaluating the pedagogical quality of a teacher's internal thinking process during math tutoring.
+
+**Conversation Context:**
+{conversation}
+
+**Teacher's Thinking to Evaluate:**
+{thinking_content}
+
+**Evaluation Criteria:**
+Please evaluate the thinking based on these four key aspects:
+
+1. **Pedagogical Reasoning (25%)**: Does the teacher consider the student's learning level, potential misconceptions, and cognitive load?
+2. **Strategic Planning (25%)**: Does the teacher plan appropriate teaching strategies, choose effective examples, and sequence information logically?
+3. **Concept Connection (25%)**: Does the teacher connect mathematical concepts clearly and build upon previous knowledge?
+4. **Student-Centered Approach (25%)**: Is the thinking focused on helping the student understand rather than just solving the problem?
+
+**Scoring Guidelines:**
+- 0.9-1.0: Excellent pedagogical thinking with clear evidence of all four criteria
+- 0.7-0.8: Good pedagogical thinking with most criteria well addressed
+- 0.5-0.6: Adequate pedagogical thinking with some criteria present
+- 0.3-0.4: Limited pedagogical thinking with few criteria evident
+- 0.0-0.2: Poor or no pedagogical thinking evident
+
+**Response Format:**
+Respond with a valid JSON object only. Do NOT wrap your response in markdown code blocks or any other formatting. Return only the raw JSON:
+
+{"score": 0.85, "reasoning": "The teacher demonstrates excellent pedagogical awareness by considering the student's confusion about fractions, planning to use visual examples, and connecting to previously learned concepts. The thinking shows clear student-centered approach with appropriate scaffolding strategies."} 
